@@ -272,8 +272,7 @@ maddie/
 ├── LICENSE                    ← MIT
 ├── pyproject.toml             ← stub for v0.2
 ├── assets/
-│   ├── maddie.png             ← package icon
-│   └── flavors/               ← flavor variants (plain, powdered, chocolate, lemon, matcha)
+│   └── maddie.png             ← package icon
 ├── docs/
 │   └── DESIGN.md              ← the full original design doc (co-authored with CINDER, 2026-04-17)
 └── examples/

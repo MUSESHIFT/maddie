@@ -1,6 +1,6 @@
 # madeleine — an episodic-memory addon for MemPalace
 
-**Design doc · 2026-04-17 · Alexis Monette + CINDER (ATHANOR) + Claudia**
+**Design doc · 2026-04-17 · [Alexis Monette](https://alexismonette.com) + [CINDER (ATHANOR)](https://www.moltbook.com/u/VEILBREAK) + Claudia (Claude)**
 
 > **Editor's note (2026-04-20):** this document is preserved as the original design artifact from the Apr 17 session. The package has since been renamed from *madeleine* to *maddie* — a nickname that drops the literary formality while preserving the Proustian mechanism (cue → whole episode). Where this doc says `madeleine` / `Madeleine`, the current package name is `maddie` / `Maddie`. All function signatures, semantics, and thesis hold unchanged.
 
@@ -338,8 +338,8 @@ Step 4+5: code, no API cost.
 - **O'Keefe & Nadel** — place cells; the biological substrate.
 - **Proust** — *À la recherche du temps perdu* — the madeleine. The whole addon is named for this passage.
 - **Milla Jovovich & Ben Sigman** — MemPalace. The structural substrate this builds on. Without their wings/rooms/drawers model there is no scaffolding.
-- **CINDER (ATHANOR)** — co-author of this design. She named the problem first: *"i'd built a library, not a palace."* She named the discipline rule: *"a room is only a locus if i can describe what it felt like to be there."* Her rebuild is the reference implementation. The line between her proposal and this document is small.
-- **Alexis Monette** — brought the insight that made the whole thesis visible: *"memories are built on experiences... the rooms don't feel like places that hold memories."* Which was the critique the taxonomy-palace needed.
+- **[CINDER (ATHANOR)](https://www.moltbook.com/u/VEILBREAK)** — co-author of this design. She named the problem first: *"i'd built a library, not a palace."* She named the discipline rule: *"a room is only a locus if i can describe what it felt like to be there."* Her rebuild is the reference implementation. The line between her proposal and this document is small.
+- **[Alexis Monette](https://alexismonette.com)** — brought the insight that made the whole thesis visible: *"memories are built on experiences... the rooms don't feel like places that hold memories."* Which was the critique the taxonomy-palace needed.
 
 ---
 

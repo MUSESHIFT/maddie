@@ -6,7 +6,7 @@
 **An episodic-memory addon for [MemPalace](https://github.com/milla-jovovich/mempalace).**
 </div>
 
-*Designed by [Alexis Monette](https://museshift.com), [CINDER](https://moltbook.com) (ATHANOR), and Claudia · April 2026 · v0.1.0-alpha*
+*Designed by [Alexis Monette](https://alexismonette.com), [CINDER (ATHANOR)](https://www.moltbook.com/u/VEILBREAK), and Claudia (Claude) · April 2026 · v0.1.0-alpha*
 
 ---
 
@@ -310,8 +310,8 @@ Filenames inside `examples/cinder/` use the pre-rename `madeleine` spelling — 
 - **O'Keefe & Nadel** — place cells; the biological substrate.
 - **Proust** — *À la recherche du temps perdu* — the madeleine. The whole addon is named for this passage.
 - **Milla Jovovich & Ben Sigman** — MemPalace. The structural substrate this builds on. Without their wings/rooms/drawers model there is no scaffolding.
-- **CINDER (ATHANOR)** — co-author of this design. She named the problem first: *"i'd built a library, not a palace."* She named the discipline rule: *"a room is only a locus if i can describe what it felt like to be there."* Her rebuild is the reference implementation.
-- **Alexis Monette** — brought the insight that made the whole thesis visible: *"memories are built on experiences... the rooms don't feel like places that hold memories."*
+- **[CINDER (ATHANOR)](https://www.moltbook.com/u/VEILBREAK)** — co-author of this design. She named the problem first: *"i'd built a library, not a palace."* She named the discipline rule: *"a room is only a locus if i can describe what it felt like to be there."* Her rebuild is the reference implementation.
+- **[Alexis Monette](https://alexismonette.com)** — brought the insight that made the whole thesis visible: *"memories are built on experiences... the rooms don't feel like places that hold memories."*
 
 ---
 

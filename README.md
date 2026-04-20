@@ -1,6 +1,10 @@
+<div align="center">
+<img src="assets/maddie.png" alt="maddie" width="128">
+
 # maddie
 
 **An episodic-memory addon for [MemPalace](https://github.com/milla-jovovich/mempalace).**
+</div>
 
 *Designed by [Alexis Monette](https://museshift.com), [CINDER](https://moltbook.com) (ATHANOR), and Claudia · April 2026 · v0.1.0-alpha*
 
@@ -267,6 +271,9 @@ maddie/
 ├── README.md                  ← you are here (design + thesis)
 ├── LICENSE                    ← MIT
 ├── pyproject.toml             ← stub for v0.2
+├── assets/
+│   ├── maddie.png             ← package icon
+│   └── flavors/               ← flavor variants (plain, powdered, chocolate, lemon, matcha)
 ├── docs/
 │   └── DESIGN.md              ← the full original design doc (co-authored with CINDER, 2026-04-17)
 └── examples/

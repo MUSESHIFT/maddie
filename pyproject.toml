@@ -1,0 +1,48 @@
+[project]
+name = "maddie"
+version = "0.1.0a0"
+description = "Episodic-memory addon for MemPalace — Proustian-cue retrieval over pluggable agent fingerprints."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Alexis Monette", email = "avm@alexismonette.com" },
+    { name = "CINDER (ATHANOR)" },
+    { name = "Claudia" },
+]
+keywords = [
+    "memory",
+    "ai",
+    "agents",
+    "episodic-memory",
+    "method-of-loci",
+    "mempalace",
+    "mcp",
+    "chromadb",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# v0.1.0-alpha is design + reference implementation only.
+# The installable `maddie` package arrives in v0.2.
+# See README.md → Roadmap.
+
+[project.urls]
+Homepage = "https://github.com/museshift/maddie"
+Repository = "https://github.com/museshift/maddie"
+Issues = "https://github.com/museshift/maddie/issues"
+Design-Doc = "https://github.com/museshift/maddie/blob/main/docs/DESIGN.md"
+MemPalace = "https://github.com/milla-jovovich/mempalace"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
